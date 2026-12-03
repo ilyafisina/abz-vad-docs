@@ -1,0 +1,28 @@
+title: АБЗ-ВАД — документация
+description: Руководство пользователя мобильного приложения складского учёта асфальтобетонного завода
+lang: ru
+
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+color_scheme: light
+search_enabled: true
+search:
+  heading_level: 3
+  previews: 2
+  button: true
+
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Наверх"
+
+aux_links:
+  "Все разделы": "/abz-vad-docs/"
+
+footer_content: "АБЗ-ВАД · складской учёт асфальтобетонного завода"
+
+# Служебные файлы, которые не являются страницами
+exclude:
+  - README.md

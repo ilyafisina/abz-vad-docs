@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "title": "Справка АБЗ-ВАД",
+  "sections": [
+    { "id": "role-warehouseman", "group": "role", "title": "Руководство кладовщика", "description": "Ежедневные задачи: приёмка, выдача, заявки, перемещения", "path": "roles/warehouseman.html", "roles": ["WAREHOUSEMAN"] },
+    { "id": "role-manager", "group": "role", "title": "Руководство менеджера", "description": "Согласование заявок и списаний, контроль складов", "path": "roles/manager.html", "roles": ["MANAGER"] },
+    { "id": "role-admin", "group": "role", "title": "Руководство администратора", "description": "Снабжение, пользователи, склады, номенклатура", "path": "roles/admin.html", "roles": ["ADMIN"] },
+
+    { "id": "start", "group": "general", "title": "Начало работы", "description": "Вход, адрес сервера, главный экран, профиль", "path": "getting-started.html", "roles": ["WAREHOUSEMAN", "MANAGER", "ADMIN"] },
+
+    { "id": "stock", "group": "guide", "title": "Остатки и движение товара", "description": "Остатки, карточка товара, карточка учёта движения", "path": "guides/stock.html", "roles": ["WAREHOUSEMAN", "MANAGER", "ADMIN"] },
+    { "id": "scanner", "group": "guide", "title": "Сканер кодов", "description": "Поиск товара по коду АБПХ, штрихкоду, QR-коду", "path": "guides/scanner.html", "roles": ["WAREHOUSEMAN", "MANAGER", "ADMIN"] },
+    { "id": "requests", "group": "guide", "title": "Заявки и закупки", "description": "От потребности до поставки: статусы и действия", "path": "guides/requests.html", "roles": ["WAREHOUSEMAN", "MANAGER", "ADMIN"] },
+    { "id": "receipt", "group": "guide", "title": "Поступление по накладной", "description": "Приёмка по заявке и внеплановый приход", "path": "guides/receipt.html", "roles": ["WAREHOUSEMAN", "ADMIN"] },
+    { "id": "expense", "group": "guide", "title": "Выдача и списание", "description": "Виды выдачи, получатели, списание с согласованием", "path": "guides/expense.html", "roles": ["WAREHOUSEMAN", "MANAGER", "ADMIN"] },
+    { "id": "transfers", "group": "guide", "title": "Перемещения", "description": "Создание, одобрение, отправка, приёмка с расхождениями", "path": "guides/transfers.html", "roles": ["WAREHOUSEMAN", "MANAGER", "ADMIN"] },
+    { "id": "inventory", "group": "guide", "title": "Инвентаризация", "description": "Сверка факта с учётом и корректировка", "path": "guides/inventory.html", "roles": ["WAREHOUSEMAN", "ADMIN"] },
+    { "id": "reports", "group": "guide", "title": "Отчёты", "description": "Отчёты за период, выгрузка в PDF, Excel, CSV", "path": "guides/reports.html", "roles": ["MANAGER", "ADMIN"] },
+    { "id": "notifications", "group": "guide", "title": "Уведомления", "description": "Какие события приходят и кому", "path": "guides/notifications.html", "roles": ["WAREHOUSEMAN", "MANAGER", "ADMIN"] },
+
+    { "id": "faq", "group": "general", "title": "Вопросы и проблемы", "description": "Нет соединения, нет прав, ошибка в документе", "path": "faq.html", "roles": ["WAREHOUSEMAN", "MANAGER", "ADMIN"] }
+  ]
+}
