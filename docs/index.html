@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>АБЗ-ВАД — документация пользователя</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="description" content="Руководство пользователя мобильного приложения складского учёта асфальтобетонного завода АБЗ-ВАД" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
+  <link rel="icon" href="assets/logo.png" />
+  <!-- Тема Docsify -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css" />
+  <style>
+    :root {
+      --theme-color: #153a7e;
+      --base-font-size: 16px;
+    }
+    .sidebar .app-name-link img { max-width: 72px; border-radius: 16px; }
+    .markdown-section { max-width: 860px; }
+    .markdown-section table { display: table; width: 100%; }
+    .markdown-section pre > code { font-size: 0.85em; line-height: 1.5; }
+    .markdown-section h1 { color: #153a7e; }
+    .role-badge {
+      display: inline-block; padding: 2px 10px; border-radius: 999px;
+      background: #e8eefb; color: #153a7e; font-size: 0.85em; font-weight: 600;
+    }
+    /* Режим встраивания в приложение (?app=1): без боковой панели и кнопки меню — навигация в самом приложении */
+    body.in-app .sidebar, body.in-app .sidebar-toggle { display: none; }
+    body.in-app .content { left: 0 !important; padding-top: 8px; }
+    body.in-app .markdown-section { padding: 16px 18px 40px; }
+  </style>
+</head>
+<body>
+  <div id="app">Загрузка документации…</div>
+  <script>
+    // Встраивание в мобильное приложение: адрес вида index.html?app=1#/guide-stock
+    if (/[?&]app=1\b/.test(location.search)) document.body.classList.add('in-app');
+
+    window.$docsify = {
+      name: 'АБЗ-ВАД',
+      logo: 'assets/logo.png',
+      repo: 'https://github.com/ilyafisina/abz-vad-docs',
+      homepage: 'README.md',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      maxLevel: 3,
+      auto2top: true,
+      relativePath: false,
+      // Ссылки внутри документации указывают на .md — так они работают и на GitHub, и здесь
+      externalLinkTarget: '_blank',
+      notFoundPage: true,
+      search: {
+        placeholder: 'Поиск по документации',
+        noData: 'Ничего не найдено',
+        depth: 3,
+      },
+      pagination: {
+        previousText: 'Назад',
+        nextText: 'Далее',
+        crossChapter: true,
+        crossChapterText: true,
+      },
+      'flexible-alerts': {
+        note: { label: 'Примечание' },
+        tip: { label: 'Совет' },
+        warning: { label: 'Внимание' },
+        attention: { label: 'Важно' },
+      },
+      copyCode: { buttonText: 'Копировать', successText: 'Скопировано' },
+    };
+  </script>
+  <!-- Docsify и плагины -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-pagination@2/dist/docsify-pagination.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-plugin-flexible-alerts@1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@3"></script>
+</body>
+</html>
